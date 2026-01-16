@@ -60,6 +60,6 @@ int main()
 	dog1.setAge(3);
 	dog1.displayData();
 	dog1.bark(dog1);
-	dog1.setAge(4);
+	dog1.setBreed("Bulldog");
 	return 0;
 }
